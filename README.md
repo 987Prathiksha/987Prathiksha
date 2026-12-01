@@ -25,8 +25,8 @@
 ### 🚀 Highlighted Project
 - 🏥 **[Smart Healthcare Appointment System](https://github.com)**  
   *A multi-role booking engine allowing patients to view live doctor availabilities and scheduling dashboard panels built out with Node, React, and MongoDB architecture.*
-- 📚 **[Library Management System]**
-- *Bibliotheca is a modern, responsive full-stack web application for managing library operations, catalog management, circulation records, user authentication, and automated overdue fine tracking. Built with Flask, Flask-SQLAlchemy, Flask-Login, and Bootstrap 5 with a sleek glassmorphism design system.*
+- 📚 **[Library Management System](https://github.com/987Prathiksha/library-management-system.git)**
+  *Bibliotheca is a modern, responsive full-stack web application for managing library operations, catalog management, circulation records, user authentication, and automated overdue fine tracking. Built with Flask, Flask-SQLAlchemy, Flask-Login, and Bootstrap 5 with a sleek glassmorphism design system.*
 ---
 <div align="center">
   <p><i>"Turning logic and data constraints into functional, interactive web applications."</i></p>
